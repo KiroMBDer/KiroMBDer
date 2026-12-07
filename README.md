@@ -13,7 +13,7 @@ I am looking for a working student job or an internship, up to 20 hours a week d
 
 ## Experience
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/aiq-dark.svg"><img align="right" src="assets/aiq-light.svg" width="90" alt="AI Quintessential"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-aiq-dark.svg"><img align="right" src="assets/logo-aiq-light.svg" width="170" alt="AI Quintessential"></picture>
 
 **Software Developer**, AI Quintessential, London<br>
 Nov 2023 – Dec 2026 · part-time, 20 hours a week
@@ -47,14 +47,14 @@ Nov 2023 – Dec 2026 · part-time, 20 hours a week
 
 ## Education
 
-<img align="right" src="assets/ovgu.svg" width="170" alt="Otto von Guericke University Magdeburg">
+<img align="right" src="assets/logo-ovgu.svg" width="170" alt="Otto von Guericke University Magdeburg">
 
 **B.Sc. Computer Science**, Otto-von-Guericke University Magdeburg<br>
 2025 – expected March 2028
 
 <br clear="right">
 
-<img align="right" src="assets/alexandria.svg" width="50" alt="Alexandria University">
+<img align="right" src="assets/logo-alexandria.svg" width="170" alt="Alexandria University">
 
 **Electrical Engineering** (bachelor studies), Alexandria University, Egypt<br>
 2019 – 2024
