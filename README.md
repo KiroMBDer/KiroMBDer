@@ -25,7 +25,7 @@ Nov 2023 – Dec 2026 · part-time, 20 hours a week
 
 ## Projects
 
-### [AgentForge AI](https://github.com/KiroMBDer/agentforge-ai) · in progress
+### AgentForge AI · in progress (code private for now)
 **Agent workflow that answers questions from documents**
 
 - Planner, document analysis and validation agents built with LangGraph
