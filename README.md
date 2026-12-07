@@ -47,7 +47,7 @@ Nov 2023 – Dec 2026 · part-time, 20 hours a week
 
 ## Education
 
-<img align="right" src="assets/logo-ovgu.svg" width="170" alt="Otto von Guericke University Magdeburg">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-ovgu-dark.svg"><img align="right" src="assets/logo-ovgu.svg" width="170" alt="Otto von Guericke University Magdeburg"></picture>
 
 **B.Sc. Computer Science**, Otto-von-Guericke University Magdeburg<br>
 2025 – expected March 2028
