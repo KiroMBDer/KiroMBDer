@@ -25,29 +25,25 @@ Nov 2023 – Dec 2026 · part-time, 20 hours a week
 
 ## Projects
 
-### AgentForge AI · planned
-**Multi-agent AI and workflow automation platform**
+### [AgentForge AI](https://github.com/KiroMBDer/agentforge-ai) · in progress
+**Agent workflow that answers questions from documents**
 
-A platform to create, run and monitor AI agents that analyse documents, find information, use external tools and carry out multi-step tasks.
+- Planner, document analysis and validation agents built with LangGraph
+- Answers name their sources (file and line)
+- A person must approve before anything is published
+- FastAPI backend, pytest tests, Docker, GitHub Actions
 
-- Multi-agent orchestration with LangGraph, with human approval before sensitive actions
-- Document search with RAG and source attribution
-- Tool access through an own MCP server, with agent permissions
-- Evaluation and monitoring of answer quality, latency, tokens and cost
+<sub>Next: test with a real model, embedding search, MCP, evaluation, monitoring, dashboard</sub>
 
-<sub>Planned stack: Python · FastAPI · LangGraph · MCP · PostgreSQL / pgvector · Docker · GitHub Actions</sub>
+### QualityOps · in progress (code private for now)
+**Testing project around an invoice approval app**
 
-### QualityOps · planned
-**End-to-end software testing and quality engineering platform**
-
-A business application with user roles and approval workflows, tested through the whole test life cycle, also used to test AgentForge AI.
-
+- Small web app with two user roles and synthetic data
 - Test strategy, test cases and requirements traceability
-- UI and API automation, database checks
-- Performance, security and accessibility testing on my own application
-- Quality gates and reports in the CI pipeline
+- Playwright API and UI tests in TypeScript, with page objects
+- Docker, GitHub Actions and an HTML test report
 
-<sub>Planned stack: Playwright · TypeScript · Pytest · Postman · k6 · OWASP ZAP · GitHub Actions</sub>
+<sub>Next: database checks, performance, security and accessibility tests, tests for AgentForge AI</sub>
 
 ## Education
 
