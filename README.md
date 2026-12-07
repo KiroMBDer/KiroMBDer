@@ -1,39 +1,87 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Kirollous Ayoub, AI agent developer and software tester"></picture>
+# Kirollous Ayoub
 
-<div align="center">
+**AI agent developer and software tester**<br>
+Computer Science student at OVGU Magdeburg · Open to working student jobs and internships
 
-<a href="https://www.linkedin.com/in/kirollous-mahrous"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a> <img src="https://img.shields.io/badge/Magdeburg,_Germany-334155?style=for-the-badge" alt="Magdeburg, Germany" /> <img src="https://img.shields.io/badge/Available_now-15803D?style=for-the-badge" alt="Available now" />
+[LinkedIn](https://www.linkedin.com/in/kirollous-mahrous) · Magdeburg, Germany · Available now
 
-</div>
+## About
 
-## 🤖 What I do
+I build AI agents and I test software. For three years I integrated LLM APIs into a live multi-tenant learning platform, tested it by hand and with Playwright, and looked after its cloud setup.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="AI agents, LLM integration, software testing, delivery"></picture>
+I am looking for a working student job or an internship, up to 20 hours a week during the semester.
 
-## ✅ Questions I ask about every AI agent
+## Experience
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/checks-dark.svg"><img src="assets/checks-light.svg" width="100%" alt="Same data in, same answer out? What happens when data is missing or late? Can a person see why the agent wants to act?"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/aiq-dark.svg"><img align="right" src="assets/aiq-light.svg" width="90" alt="AI Quintessential"></picture>
 
-## 💼 Experience
+**Software Developer**, AI Quintessential, London<br>
+Nov 2023 – Dec 2026 · part-time, 20 hours a week
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><img src="assets/work-light.svg" width="100%" alt="Software Developer at AI Quintessential: AI agents, LLM APIs, manual testing, Playwright, AWS, Terraform, Docker, GitHub Actions"></picture>
+- Built AI agents and integrated LLM APIs on a live multi-tenant learning platform
+- Tested features manually and wrote automated tests with Playwright
+- Set up infrastructure with AWS, Terraform, Docker, GitHub Actions and Cloudflare
+- Did AI, infrastructure and testing work on Moodle and WordPress platforms
 
-## 🎓 Education
+## Projects
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img src="assets/education-light.svg" width="100%" alt="B.Sc. Computer Science, OVGU Magdeburg, expected March 2028. Electrical Engineering studies, Alexandria University, 2019 to 2024"></picture>
+### AgentForge AI · planned
+**Multi-agent AI and workflow automation platform**
 
-## 🧰 Toolbox
+A platform to create, run and monitor AI agents that analyse documents, find information, use external tools and carry out multi-step tasks.
 
-<div align="center">
+- Multi-agent orchestration with LangGraph, with human approval before sensitive actions
+- Document search with RAG and source attribution
+- Tool access through an own MCP server, with agent permissions
+- Evaluation and monitoring of answer quality, latency, tokens and cost
 
-<img src="https://skillicons.dev/icons?i=py,java,git,linux,docker,aws,terraform,githubactions,cloudflare,wordpress" alt="Python, Java, Git, Linux, Docker, AWS, Terraform, GitHub Actions, Cloudflare, WordPress" />
+<sub>Planned stack: Python · FastAPI · LangGraph · MCP · PostgreSQL / pgvector · Docker · GitHub Actions</sub>
 
-<img src="https://img.shields.io/badge/AI_agents-6D28D9?style=for-the-badge" alt="AI agents" /> <img src="https://img.shields.io/badge/LLM_APIs-7C3AED?style=for-the-badge" alt="LLM APIs" /> <img src="https://img.shields.io/badge/Claude-B45309?style=for-the-badge" alt="Claude" /> <img src="https://img.shields.io/badge/ChatGPT-0F766E?style=for-the-badge" alt="ChatGPT" />
+### QualityOps · planned
+**End-to-end software testing and quality engineering platform**
 
-<img src="https://img.shields.io/badge/Playwright-15803D?style=for-the-badge" alt="Playwright" /> <img src="https://img.shields.io/badge/Manual_testing-166534?style=for-the-badge" alt="Manual testing" /> <img src="https://img.shields.io/badge/Moodle-C2410C?style=for-the-badge" alt="Moodle" />
+A business application with user roles and approval workflows, tested through the whole test life cycle, also used to test AgentForge AI.
 
-</div>
+- Test strategy, test cases and requirements traceability
+- UI and API automation, database checks
+- Performance, security and accessibility testing on my own application
+- Quality gates and reports in the CI pipeline
 
-## 🌍 Languages
+<sub>Planned stack: Playwright · TypeScript · Pytest · Postman · k6 · OWASP ZAP · GitHub Actions</sub>
 
-English (C1) · German (B1) · Italian (A2) · Arabic (native)
+## Education
+
+<img align="right" src="assets/ovgu.svg" width="170" alt="Otto von Guericke University Magdeburg">
+
+**B.Sc. Computer Science**, Otto-von-Guericke University Magdeburg<br>
+2025 – expected March 2028
+
+<br clear="right">
+
+<img align="right" src="assets/alexandria.svg" width="50" alt="Alexandria University">
+
+**Electrical Engineering** (bachelor studies), Alexandria University, Egypt<br>
+2019 – 2024
+
+<br clear="right">
+
+## Skills
+
+**AI:** AI agents, LLM APIs, Claude, ChatGPT<br>
+**Testing:** Manual testing, Playwright<br>
+**Cloud and delivery:** AWS, Terraform, Docker, GitHub Actions, Cloudflare<br>
+**Programming:** Python, Java, C, C++, Git, Linux<br>
+**Earlier engineering:** MATLAB/Simulink, OpenCV, ROS, Arduino
+
+## Certificates
+
+- **IELTS**, English C1
+- **Dragon Camp**, e-mobility training, E-JUST, 2022
+
+## Languages
+
+Arabic (native) · English (C1) · German (B1) · Italian (A2)
+
+---
+
+**Kurzprofil:** Informatikstudent (B.Sc.) an der Otto-von-Guericke-Universität Magdeburg, drei Jahre Softwareentwickler bei AI Quintessential. Schwerpunkt: KI-Agenten, LLM-Integration und Softwaretests.
