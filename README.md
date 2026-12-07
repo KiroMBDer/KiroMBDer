@@ -1,65 +1,39 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Kirollous Ayoub, AI agent developer and software tester"></picture>
+
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Kirollous Ayoub, computer science student in Magdeburg, open to working student jobs and internships" />
-
-<a href="https://www.linkedin.com/in/kirollous-mahrous"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Magdeburg,_Germany-6D28D9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Magdeburg, Germany" />
-<img src="https://img.shields.io/badge/Available_now-15803D?style=for-the-badge" alt="Available now" />
+<a href="https://www.linkedin.com/in/kirollous-mahrous"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a> <img src="https://img.shields.io/badge/Magdeburg,_Germany-334155?style=for-the-badge" alt="Magdeburg, Germany" /> <img src="https://img.shields.io/badge/Available_now-15803D?style=for-the-badge" alt="Available now" />
 
 </div>
 
-## 👋 About me
+## 🤖 What I do
 
-I like software that **touches real hardware**, and AI agents that are **properly tested**.
-I came from building electric race cars, moved into motor control, and then spent three years building a live learning platform. Now I study computer science in Magdeburg.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="AI agents, LLM integration, software testing, delivery"></picture>
 
-- 🎓 **B.Sc. Computer Science**, Otto-von-Guericke-Universität Magdeburg (expected March 2028)
-- 🔎 Looking for a **working student job or internship**, up to 20 hours a week during the semester
-- 🌍 English (C1) · German (B1) · Italian (A2) · Arabic (native)
+## ✅ Questions I ask about every AI agent
 
-## 🏆 Achievements
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/checks-dark.svg"><img src="assets/checks-light.svg" width="100%" alt="Same data in, same answer out? What happens when data is missing or late? Can a person see why the agent wants to act?"></picture>
 
-<img src="assets/achievements.svg" width="100%" alt="Shell Eco-marathon finalist team · electrical lead and team manager · 3 years as software developer · 11th place, Autonomous Programming Competition 2023" />
+## 💼 Experience
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><img src="assets/work-light.svg" width="100%" alt="Software Developer at AI Quintessential: AI agents, LLM APIs, manual testing, Playwright, AWS, Terraform, Docker, GitHub Actions"></picture>
+
+## 🎓 Education
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img src="assets/education-light.svg" width="100%" alt="B.Sc. Computer Science, OVGU Magdeburg, expected March 2028. Electrical Engineering studies, Alexandria University, 2019 to 2024"></picture>
 
 ## 🧰 Toolbox
 
 <div align="center">
 
-**Programming**
+<img src="https://skillicons.dev/icons?i=py,java,git,linux,docker,aws,terraform,githubactions,cloudflare,wordpress" alt="Python, Java, Git, Linux, Docker, AWS, Terraform, GitHub Actions, Cloudflare, WordPress" />
 
-<img src="https://skillicons.dev/icons?theme=dark&i=java,py,c,cpp,matlab,git,linux" alt="Java, Python, C, C++, MATLAB, Git, Linux" />
+<img src="https://img.shields.io/badge/AI_agents-6D28D9?style=for-the-badge" alt="AI agents" /> <img src="https://img.shields.io/badge/LLM_APIs-7C3AED?style=for-the-badge" alt="LLM APIs" /> <img src="https://img.shields.io/badge/Claude-B45309?style=for-the-badge" alt="Claude" /> <img src="https://img.shields.io/badge/ChatGPT-0F766E?style=for-the-badge" alt="ChatGPT" />
 
-**Robotics and embedded**
-
-<img src="https://skillicons.dev/icons?theme=dark&i=ros,opencv,arduino" alt="ROS, OpenCV, Arduino" />
-
-<img src="https://img.shields.io/badge/Simulink-E16737?style=for-the-badge" alt="Simulink" /> <img src="https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge" alt="Gazebo" /> <img src="https://img.shields.io/badge/CAN_bus-334155?style=for-the-badge" alt="CAN bus" /> <img src="https://img.shields.io/badge/PCB_design-166534?style=for-the-badge" alt="PCB design" />
-
-**Cloud and testing**
-
-<img src="https://skillicons.dev/icons?theme=dark&i=aws,terraform,docker,githubactions,cloudflare" alt="AWS, Terraform, Docker, GitHub Actions, Cloudflare" />
-
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" /> <img src="https://img.shields.io/badge/LLM_APIs_and_AI_agents-7C3AED?style=for-the-badge" alt="LLM APIs and AI agents" />
+<img src="https://img.shields.io/badge/Playwright-15803D?style=for-the-badge" alt="Playwright" /> <img src="https://img.shields.io/badge/Manual_testing-166534?style=for-the-badge" alt="Manual testing" /> <img src="https://img.shields.io/badge/Moodle-C2410C?style=for-the-badge" alt="Moodle" />
 
 </div>
 
-## 🚀 Projects
+## 🌍 Languages
 
-<div align="center">
-<a href="https://github.com/KiroMBDer/Regenerative_Braking"><img src="assets/project-braking.svg" width="32%" alt="Regenerative braking" /></a>
-<a href="https://github.com/KiroMBDer/Solar_Panel"><img src="assets/project-solar.svg" width="32%" alt="Solar panel model" /></a>
-<a href="https://github.com/KiroMBDer/Hardware"><img src="assets/project-power.svg" width="32%" alt="Power electronics" /></a>
-</div>
-
-## 🛣️ My road so far
-
-<img src="assets/journey.svg" width="100%" alt="2020 AUM electric car team · 2023 motor control at Pangolin and ODrive · 2023 to 2026 AI Quintessential · 2025 OVGU Magdeburg · 2028 expected graduation" />
-
-## 💼 Experience
-
-| Where | What I did |
-|---|---|
-| **AI Quintessential** · Nov 2023 – Dec 2026 | AI agents and LLM APIs on a live multi-tenant platform, AWS, Terraform, Docker, GitHub Actions, Playwright |
-| **Pangolin Laser Systems** · 2023 | BLDC motor position control in MATLAB/Simulink, Python and C++, tests on real hardware |
-| **ODrive** · 2023 | Requirements analyst for BLDC motor control strategies |
-| **AUM Shell Eco-marathon team** · 2020 – 2023 | Electrical lead, team manager, PCBs, CAN, regenerative braking, autonomous driving and vision |
+English (C1) · German (B1) · Italian (A2) · Arabic (native)
