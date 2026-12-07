@@ -76,8 +76,4 @@ Nov 2023 – Dec 2026 · part-time, 20 hours a week
 
 ## Languages
 
-Arabic (native) · English (C1) · German (B1) · Italian (A2)
-
----
-
-**Kurzprofil:** Informatikstudent (B.Sc.) an der Otto-von-Guericke-Universität Magdeburg, drei Jahre Softwareentwickler bei AI Quintessential. Schwerpunkt: KI-Agenten, LLM-Integration und Softwaretests.
+English (C1) · German (B1) · Italian (A2)
